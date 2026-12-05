@@ -1,0 +1,3 @@
+import { ShieldCheck, UsersRound, CalendarDays, CarFront, Route } from 'lucide-react';
+const features = [[ShieldCheck, 'Safety, always', 'Good habits from day one'], [UsersRound, 'People who care', 'Patient, personal guidance'], [CalendarDays, 'Fits your routine', 'Flexible lesson schedules'], [CarFront, 'Learn by doing', 'Real roads. Real confidence.'], [Route, 'Every step covered', 'From basics to test day']];
+export default function Features() {return <section className="feature-strip"><div className="page-width feature-grid">{features.map(([Icon,title,description])=><div className="feature" key={title}><Icon size={28} strokeWidth={1.5}/><div><h3>{title}</h3><p>{description}</p></div></div>)}</div></section>;}
